@@ -1,3 +1,7 @@
+## Render para ver la pagina online
+
+https://pre-entrega-react-2026.onrender.com
+
 ## Parte 2
 
 Se conecta el proyecto a Firebase mediante una base de datos NoSQL y se incorpora el servicio de autenticación.
