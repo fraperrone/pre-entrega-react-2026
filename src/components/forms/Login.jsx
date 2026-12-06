@@ -105,6 +105,17 @@ const Login = () => {
                   'Iniciar sesión'
                 )}
               </Button>
+
+              <br/>
+              <Button 
+                variant="secondary"
+                className="w-100 mt-2"
+                onClick={() => {
+                  setCredentials({ email: 'fperronerey@gmail.com', password: 'admin1234' });
+                }}
+              >
+                Ingresar Credenciales Admin
+              </Button>
             </Form>
 
             <div className="text-center mt-4">

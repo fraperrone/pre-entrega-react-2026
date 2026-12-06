@@ -8,9 +8,9 @@ Se conecta el proyecto a Firebase mediante una base de datos NoSQL y se incorpor
 - Se agregan modales y mensajes de alerta para informar el resultado de las operaciones.
 - Se utiliza React-Bootstrap para lograr un diseño responsivo.
 
-### Credenciales de prueba
+### Credenciales de prueba (Se agregan al form con el boton de usar credenciales de prueba en la página de login)
 
-- Usuario: `fperronerey`
+- Usuario: `fperronerey@gmail.com`
 - Contraseña: `admin1234`
 
 **Nota:** El carrito es demostrativo. Al no contar con un sistema de pagos real, no modifica los datos de la base de datos.
